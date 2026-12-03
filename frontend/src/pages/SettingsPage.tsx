@@ -55,6 +55,16 @@ export default function SettingsPage() {
             >
               {t('settings.english')}
             </button>
+	    <button
+              onClick={() => { i18n.changeLanguage('pt'); localStorage.setItem('app_language', 'pt') }}
+              className={`flex-1 py-2.5 rounded-xl text-sm font-medium border transition-colors ${
+                i18n.language === 'pt'
+                  ? 'bg-brand-50 text-brand-700 border-brand-200'
+                  : 'border-[#E5E7EB] text-[#6B7280] hover:bg-[#F9FAFB]'
+              }`}
+            >
+              {t('settings.portuguese')}
+            </button>
           </div>
         </div>
 
